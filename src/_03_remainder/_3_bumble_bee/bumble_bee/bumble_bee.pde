@@ -7,9 +7,19 @@ void setup() {
 }
 
 void draw() {
-  
+  for (int i=0; i<=400;i=i+5){
+  if (i%2==1){
+  fill(255,255,0); 
+  }
+  if (i%2==0){
+  fill(0,0,0);  
+  }
 // First run the program and you should see a flower.  
-  
+  circle(i+10,i+10,50);
+  if (i==400){
+  drawBeeFace(i+10,i+10);  
+  }
+  }
   
 /* Then, use a loop to make a body for the Bee! 
 (see the image on the recipe, it's a diagonal line of circles)
@@ -21,7 +31,7 @@ Use remainder to make the colors alternate between yellow and black
 /*
 Now put his head on using drawBeeFace(x,y)
 */
-
+  
 }
 
 /**************   Use these methods but  DON'T CHANGE THE CODE BELOW  **************/
